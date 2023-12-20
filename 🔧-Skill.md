@@ -1,0 +1,6 @@
+- Language: Java 17
+- Framework: Spring
+  - springboot 3.2.0
+  - spring data jpa, querydsl
+- Database: mysql, redis
+- Infra: aws ec2
