@@ -5,6 +5,9 @@
 - [ ] 기상청 날씨 api
 - ### 중원
   - [ ] [PR 후 Github Actions workflow에서 secert key가 empty로 인식될 때]()
+  - [x] MinIO를 이용한 스토리지 컨테이너 구축
+      - [x] [Springboot + MinIO + Docker로 구성한 파일 스토리지(1)](https://shoenoe.tistory.com/2)
+      - [x] [Springboot + MinIO + Docker로 구성한 파일 스토리지(2)](https://shoenoe.tistory.com/3)
 
 - ### 세희
   - [ ] [Checkstyle(Java Lint) 적용기]()
