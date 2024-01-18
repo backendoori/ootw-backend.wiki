@@ -12,5 +12,7 @@
 
 - ### 세희
   - [ ] [Checkstyle(Java Lint) 적용기]()
+  - [ ] [Apache JMeter(1) 정말 간단한 부하 테스트를 진행해보자!](https://medium.com/@Hailey24/apache-jmeter-1-%EC%A0%95%EB%A7%90-%EA%B0%84%EB%8B%A8%ED%95%9C-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%A7%84%ED%96%89%ED%95%B4%EB%B3%B4%EC%9E%90-60d459765d02)
+  - [ ] [Apache JMeter(2) 더 다양한 API를 테스트 해보자.](https://medium.com/@Hailey24/apache-jmeter-2-%EB%8D%94-%EB%8B%A4%EC%96%91%ED%95%9C-api%EB%A5%BC-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%95%B4%EB%B3%B4%EC%9E%90-040c3d8ee5b9)
 
 - ### 현우
