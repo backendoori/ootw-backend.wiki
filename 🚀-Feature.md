@@ -2,6 +2,12 @@
 ## 유저 기능
 <img src="https://github.com/backendoori/ootw-backend/assets/85275893/060ad369-ee53-4116-aed0-2d9ee2feeb57" width="500px">
 
+1. 익명 사용자는 회원 가입을 할 수 있다.
+  - 회원 가입 요청 후 사용자의 가입 이메일로 인증 코드가 전송된다.
+2. 익명 사용자는 회원 가입 후 인증 코드를 잊어버리면 다시 요청 할 수 있다.
+3. 익명 사용자는 전송 받은 인증 코드를 통해 이메일 인증을 완료할 수 있다.
+4. 익명 사용자는 이메일 인증 완료 후 로그인을 완료하고 JWT 토큰을 발급할 수 있다.
+
 ## 현재 날씨 조회 기능
 <img src="https://github.com/backendoori/ootw-backend/assets/85275893/694748c5-ae9b-4828-aaa4-cdd1e3415d4e" width="500px">
 
