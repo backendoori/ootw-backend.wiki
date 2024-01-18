@@ -11,6 +11,9 @@
 ## 현재 날씨 조회 기능
 <img src="https://github.com/backendoori/ootw-backend/assets/85275893/694748c5-ae9b-4828-aaa4-cdd1e3415d4e" width="500px">
 
+1. 익명 사용자는 현재 날씨(현재 기온, 하늘 상태, 기후 형태)를 확인할 수 있다.
+   - 🚨 현재는 로그인한 사용자만 확인 가능하지만 추후 권한 수정 예정
+
 ## 아바타(아이템) 기능
 <img src="https://github.com/backendoori/ootw-backend/assets/85275893/877fdef9-ebf5-4a27-b6e0-4b926a01b503" width="500px">
 
